@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+    margin: 0;
+    overflow: hidden;
+    background: #0e1117;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    color: #e6e6e6;
+}
+
+/* Dashboard container */
+#dashboard {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 340px;
+    background: #161b22;
+    border: 1px solid #30363d;
+    padding: 18px;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #30363d;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+}
+
+.header h1 {
+    font-size: 1.05rem;
+    margin: 0;
+    font-weight: 600;
+}
+
+.header span {
+    font-size: 0.85rem;
+    color: #9da7b3;
+}
+
+/* Grid layout */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+/* Cards */
+.card {
+    background: #0d1117;
+    border: 1px solid #30363d;
+    padding: 12px;
+}
+
+.card h3 {
+    font-size: 0.75rem;
+    margin: 0 0 6px 0;
+    color: #8b949e;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.card p {
+    font-size: 1.1rem;
+    margin: 0;
+    font-weight: 600;
+    color: #e6edf3;
+}
+
+    </style>
+</head>
+<body>
+
+<div id="dashboard">
+    <div class="header">
+        <h1>Pune Sky Dashboard</h1>
+        <span id="time">--:--:--</span>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Wind Speed</h3>
+            <p id="wind">-- kph</p>
+        </div>
+
+        <div class="card">
+            <h3>Sunrise</h3>
+            <p id="sunrise">--</p>
+        </div>
+
+        <div class="card">
+            <h3>Sunset</h3>
+            <p id="sunset">--</p>
+        </div>
+
+        <div class="card">
+            <h3>Moonrise</h3>
+            <p id="moonrise">--</p>
+        </div>
+
+        <div class="card">
+            <h3>Moonset</h3>
+            <p id="moonset">--</p>
+        </div>
+    </div>
+</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+  }
+}
+</script>
+
+<script type="module" src="app.js"></script>
+
+</body>
+
+</html>
